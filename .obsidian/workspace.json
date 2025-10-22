@@ -1,0 +1,282 @@
+{
+  "main": {
+    "id": "cbcdef5ad0375e65",
+    "type": "split",
+    "children": [
+      {
+        "id": "241fecb06ea8821b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b43fc120e92bfd68",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AWS/Computing/AWS_Computing.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AWS_Computing"
+            }
+          },
+          {
+            "id": "63c9f67b4b133ea4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Azure/Azure_SB/Azure_SB.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Azure_SB"
+            }
+          },
+          {
+            "id": "2899711157d1a002",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AWS/Networking/VPC/VPC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "VPC"
+            }
+          },
+          {
+            "id": "9893bc286b8c64b2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AWS/AWS_SB/AWS_SB.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AWS_SB"
+            }
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "a21882c23f49a78c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "006c0cc8b73c8814",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Infra/Infra.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Infra"
+            }
+          },
+          {
+            "id": "774eb0e644ca151d",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0126eb2a80a84e5f",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2b95c557a76c826",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "08249549aaf60309",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b0e20d0afd6b4aa0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "529faceb50bb2975",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ee4d1855e4daf00a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f2945e2c36e7c822",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "435e6157c3dce4fc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "d8a01906ed7f5c83",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "6e7794b726e7c0a8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "08c0bd9c3a0ecf98",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9893bc286b8c64b2",
+  "lastOpenFiles": [
+    "Infra/Infra.md",
+    "AWS/AWS_SB/AWS_SB.md",
+    "AWS/Networking/VPC/VPC.md",
+    "Azure/Azure_SB/Azure_SB.md",
+    "AWS/Computing/AWS_Computing.md",
+    "AWS/Computing/EC2/EC2.md",
+    "Infra/Scale/Scale.md",
+    "Infra/Scale",
+    "Database/LB/LB.md",
+    "Infra",
+    "Database/Index/Index.md",
+    "Database/Database.md",
+    "Database/LB",
+    "Database/Tuning/Tuning.md",
+    "AWS/Networking/LB/LB.md",
+    "AWS/Management/AWS_Management.md",
+    "Azure/Azure_SD/Azure_SD.md",
+    "Azure/Azure.md",
+    "Database/Tuning",
+    "Database/Index",
+    "Database",
+    "Azure/Containers/Azure_Containers.md",
+    "Azure/Computing/Azure_Computing.md",
+    "Azure/Computing/Azure_AS/Azure_AS.md",
+    "AWS/AWS_SD/AWS_SD.md",
+    "Azure/Networking/Azure_Networking.md",
+    "Azure/Security/Azure_Security.md",
+    "Azure/Storage/Azure_Storage.md",
+    "Azure/Management/Azure_Management.md",
+    "Azure/Databases/Azure_Databases.md",
+    "Azure/Security/AD/AD.md",
+    "Azure/Security/AD",
+    "Azure/Storage/Azure_BQ/Azure_BQ.md",
+    "Azure/Storage/Azure_BQ",
+    "Azure/Containers/CR",
+    "Azure/Containers/AKS",
+    "AWS/Containers/Untitled.canvas"
+  ]
+}
