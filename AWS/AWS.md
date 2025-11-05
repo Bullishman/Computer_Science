@@ -1,24 +1,24 @@
 ![[Pasted image 20251028004940.png]]
 
-[[AWS_SD]]
+[[System Desgin]]
 
-[[AWS_SB]]
+[[Scenario]]
 
-[[AWS_Computing]]
+[[Computing]]
 
-[[AWS_Containers]]
+[[Containers]]
 
-[[AWS_Databases]]
+[[Databases]]
 
-[[AWS_DevOps]]
+[[DevOps]]
 
-[[AWS_Management]]
+[[Management]]
 
-[[AWS_Networking]]
+[[Networking]]
 
-[[AWS_Storage]]
+[[Storage]]
 
-[[AWS_Security]]
+[[Security]]
 
 AWS（Amazon Web Services）は、Amazonが提供するクラウドコンピューティングサービスの総称です。サーバー、ストレージ、データベース、ネットワークなど、ITインフラをインターネット経由で、必要なときに必要な分だけ利用できるサービスです。
 

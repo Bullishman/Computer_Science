@@ -50,80 +50,80 @@
             }
           },
           {
-            "id": "62a712d4f91134e5",
+            "id": "d5fc39942e4e416f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network/DNS/DNS.md",
+                "file": "AWS/Error Case/Error Case.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DNS"
+              "title": "Error Case"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       },
       {
         "id": "a21882c23f49a78c",
         "type": "tabs",
         "children": [
           {
-            "id": "c4fe4aeec33cc8ed",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AWS/Networking/VPC/VPC.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "VPC"
-            }
-          },
-          {
-            "id": "fbede71fc70b0587",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AWS/AWS_SD/AWS_SD.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AWS_SD"
-            }
-          },
-          {
-            "id": "f095b7fe01fdc858",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AWS/Containers/AWS_Containers.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AWS_Containers"
-            }
-          },
-          {
             "id": "f7c90ef36a44503a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AWS/Networking/AWS_Networking.md",
+                "file": "AWS/Networking/Networking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AWS_Networking"
+              "title": "Networking"
+            }
+          },
+          {
+            "id": "3af628186459d909",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java/Composition/Composition.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Composition"
+            }
+          },
+          {
+            "id": "eaaae1891494bb45",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java/Method/Method.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Method"
+            }
+          },
+          {
+            "id": "975cf9423368bfb9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java/Interface/Interface.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Interface"
             }
           },
           {
@@ -296,47 +296,48 @@
       "bases:Create new base": false
     }
   },
-  "active": "f095b7fe01fdc858",
+  "active": "eaaae1891494bb45",
   "lastOpenFiles": [
-    "AWS/Containers/EKS/EKS.md",
-    "AWS/Containers/ECR/ECR.md",
-    "ECR 1.md",
-    "AWS/Containers/AWS_Containers.md",
-    "AWS/Containers/ECR",
-    "AWS/Containers/EKS",
-    "AWS/AWS_SD/AWS_SD.md",
-    "AWS/Networking/VPC/ENI/ENI.md",
-    "AWS/DevOps/AWS_DevOps.md",
-    "AWS/Computing/AWS_Computing.md",
-    "AWS/Computing/EC2/EC2.md",
-    "Infra/Infra.md",
-    "AWS/Networking/AWS_Networking.md",
-    "AWS/AWS.md",
-    "AWS/Pasted image 20251028004940.png",
-    "Network/DNS/DNS.md",
-    "AWS/Computing/EC2/AMI/AMI.md",
-    "AWS/DevOps/CodeDeploy/CodeDeploy.md",
+    "Java/Composition/Composition.md",
+    "Java/GC/GC.md",
+    "Java/Interface/Interface.md",
+    "Java/JVM/JVM.md",
+    "AWS/Networking/Networking.md",
+    "Java/CF/Collection/Collection.md",
+    "Java/Array/Array.md",
+    "Spring/Fundamentals/Fundamentals.md",
+    "Spring/AOP/AOP.md",
+    "Spring/Advanced/Advanced.md",
+    "Spring/MVC/MVC.md",
     "AWS/Networking/VPC/VPC.md",
-    "Network/NIC/NIC.md",
-    "Network/NIC",
-    "AWS/Networking/Network_Mode/Network_Mode.md",
-    "AWS/Networking/VPC/SG/SG.md",
-    "AWS/Networking/VPC/NACLs/NACLs.md",
-    "AWS/Networking/DC/DC.md",
-    "AWS/Networking/CF/CF.md",
-    "AWS/Networking/VPC/ENI",
-    "Network/Proxy/Proxy.md",
-    "Azure/Azure_SB/Azure_SB.md",
-    "Network/SSL/SSL.md",
+    "Spring/Microservices/Microservices.md",
+    "Spring/AOP/Pointcut and Advice/Pointcut and Advice.md",
+    "Spring/Kafka/Kafka.md",
+    "Spring/Messaging/Messaging.md",
+    "Spring/Data Access/Data Access.md",
+    "Spring/Caching/Caching.md",
+    "Spring/Boot/Boot.md",
+    "Spring/Cloud Data Flow/Cloud Data Flow.md",
+    "Spring/Reactive Programming/Reactive Programming.md",
+    "Spring/Spring.md",
+    "Spring/Integration and Batch Processing/Integration and Batch Processing.md",
+    "Spring/Best Practices/Best Practices.md",
+    "Spring/AOP/Concern/Concern.md",
+    "Spring/Actuator and Monitoring/Actuator and Monitoring.md",
+    "Spring/Actuator and Monitoring",
+    "Spring/Caching",
+    "Spring/Kafka",
+    "Spring/Messaging",
+    "Spring/Cloud Data Flow",
+    "Spring/Integration and Batch Processing",
+    "Spring/Best Practices",
+    "Spring/Advanced",
+    "Spring/Reactive Programming",
+    "Spring/Microservices",
+    "AWS/Pasted image 20251028004940.png",
+    "Java/JVM/Pasted image 20251031082212.png",
     "Network/Proxy/Pasted image 20251025211647.png",
-    "Network/SSL",
     "Network/Proxy/Pasted image 20251025211704.png",
-    "AWS/Containers/ECS/ECS.md",
-    "AWS/Networking/Network_Mode",
-    "AWS/Containers/Fargate",
-    "Infra/Scale",
-    "Infra",
-    "Database/LB",
     "AWS/Containers/Untitled.canvas"
   ]
 }
