@@ -17,6 +17,8 @@ Javaにおける**マルチスレッディング (Multithreading)** は、**一�
 
 ### 2. 並行性と同時性 (Concurrency vs. Parallelism)
 
+![concurrency vs parallelism](https://techdifferences.com/wp-content/uploads/2017/12/Untitled.jpg)
+
 - **並行性 (Concurrency)**: 一つのCPUコアで、複数のスレッドが**短い時間で切り替わりながら実行**され、同時に実行されているように見える状態です。
     
 - **同時性 (Parallelism)**: 複数のCPUコア（マルチコアプロセッサ）を使用して、**複数のスレッドが文字通り同時に実行**されている状態です。
