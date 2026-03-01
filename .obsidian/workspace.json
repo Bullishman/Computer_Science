@@ -8,63 +8,77 @@
         "type": "tabs",
         "children": [
           {
-            "id": "63c9f67b4b133ea4",
+            "id": "2c86628d4460a58d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Azure/Azure_SB/Azure_SB.md",
+                "file": "AWS/Databases/Databases.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Azure_SB"
+              "title": "Databases"
             }
           },
           {
-            "id": "7c76c7a2a44e6d0d",
+            "id": "9ca6d16bcb8297e1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kubernetes/Kubernetes.md",
+                "file": "AWS/Message/Message.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Kubernetes"
+              "title": "Message"
             }
           },
           {
-            "id": "3e1992b3059b38d6",
+            "id": "397a6534e4755542",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network/Proxy/Proxy.md",
+                "file": "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/36. Lab - Adding a data disk.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Proxy"
+              "title": "36. Lab - Adding a data disk"
             }
           },
           {
-            "id": "d5fc39942e4e416f",
+            "id": "563a7a437b2d5def",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AWS/Error Case/Error Case.md",
+                "file": "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/38. Best practices.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Error Case"
+              "title": "38. Best practices"
+            }
+          },
+          {
+            "id": "8777981709632cbe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/38. Best practices.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "38. Best practices"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 4
       },
       {
         "id": "a21882c23f49a78c",
@@ -109,17 +123,31 @@
             }
           },
           {
-            "id": "59044ab6a8281a78",
+            "id": "b92054d5103ab2b3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/Inheritance/Inheritance.md",
+                "file": "Spring/AOP/Concern/Concern.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Inheritance"
+              "title": "Concern"
+            }
+          },
+          {
+            "id": "65cae8398c4acb66",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Spring/AOP/Concern/Concern.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Concern"
             }
           },
           {
@@ -135,37 +163,9 @@
               "icon": "lucide-file",
               "title": "Interface"
             }
-          },
-          {
-            "id": "9c9d2ea0e6d2b3a7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Spring/Fundamentals/Fundamentals.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Fundamentals"
-            }
-          },
-          {
-            "id": "f68b464cf5a121c2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Spring/AOP/AOP.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AOP"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -188,7 +188,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "ファイルエクスプローラ"
             }
           },
           {
@@ -222,7 +222,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 225.5
+    "width": 362.5
   },
   "right": {
     "id": "ee4d1855e4daf00a",
@@ -301,53 +301,54 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:新規ベースを作成": false
     }
   },
-  "active": "7c76c7a2a44e6d0d",
+  "active": "8777981709632cbe",
   "lastOpenFiles": [
-    "Spring/Microservices/Microservices.md",
-    "Kubernetes/Kubernetes.md",
-    "Network/Proxy/Proxy.md",
-    "Spring/MVC/MVC.md",
-    "Spring/Fundamentals/Fundamentals.md",
-    "Spring/AOP/AOP.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/37. Keeping a check on costs.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/38. Best practices.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/37. Keeping a check on costs - コピー.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/36. Lab - Adding a data disk.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/35. Lab - Passing secret values.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/34. Lab - Using a variable definition file.md",
+    "AWS/Message/Message.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/33. Lab - Using Input variables.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/32. Look into the terraform state file.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/31. Lab - Creating the Azure Virtual Machine.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/30. Lab - Creating a Network Security Group - via Terraform.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/29. Lab - Creating a Network Security Group.md",
+    "AWS/Databases/Databases.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/28. Lab - Creating a Public IP Address.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/27. Getting output values.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/26. Creating a virtual network interface.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/25. Lab - Creating subnets as a separate resource.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/24. Use Maps for the subnets.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/23. Lab - Types and Values - Map.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/22. Lab - Types and Values - List.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/21. Splitting our Terraform configuration files.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/20. Lab - Using local values.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/19. Lab - Creating an Azure Virtual Network - via Terraform.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/18. Lab - Review the creation of a virtual machine.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/17. Using the depends on clause.md",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/16. Lab - Terraform - Destroying your infrastructure.md",
+    "Terraform/Terraform-on-Azure/6. Azure Networking",
+    "Terraform/Terraform-on-Azure/5. Terraform concepts summary - コピー",
+    "Terraform/Terraform-on-Azure/5. Terraform concepts summary",
+    "Terraform/Terraform-on-Azure/5",
+    "Terraform/Terraform-on-Azure/4. Azure Web App and SQL Database - コピー",
+    "Terraform/Terraform-on-Azure/4. Azure Web App and SQL Database",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines - コピー",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines/1. Setting up an Integrated Development Environment",
+    "Terraform/Terraform-on-Azure/2. Azure Storage Accounts and Virtual Machines",
+    "Terraform/Terraform-on-Azure",
     "Kubernetes/Pasted image 20251121094001.png",
-    "Java/Interface/Interface.md",
-    "Java/Inheritance/Inheritance.md",
-    "Network/SSL/SSL.md",
-    "Java/Composition/Composition.md",
-    "Infra/Infra.md",
-    "Java/GC/GC.md",
-    "Java/Array/Array.md",
-    "Spring/Best Practices/Best Practices.md",
-    "Kubernetes",
-    "Spring/Data Access/Data Access.md",
-    "AWS/Error Case/Error Case.md",
-    "Azure/Azure_SB/Azure_SB.md",
-    "Infra/Scale/Scale.md",
-    "AWS/Networking/Networking.md",
-    "Java/Method/Method.md",
-    "Java/Multithreading/Multithreading.md",
-    "Java/OOPs/OOPs.md",
-    "Java/this/this.md",
-    "Java/Java.md",
-    "Java/Thread/Thread.md",
-    "Spring/Actuator and Monitoring",
-    "Spring/Caching",
-    "Spring/Kafka",
-    "Spring/Messaging",
-    "Spring/Cloud Data Flow",
-    "Spring/Integration and Batch Processing",
-    "Spring/Best Practices",
-    "Spring/Advanced",
-    "Spring/Reactive Programming",
     "AWS/Pasted image 20251028004940.png",
     "Java/JVM/Pasted image 20251031082212.png",
     "Network/Proxy/Pasted image 20251025211647.png",
